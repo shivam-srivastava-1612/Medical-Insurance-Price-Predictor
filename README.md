@@ -1,2 +1,2 @@
 # Medical-Insurance-Price-Predictor
-Medical Insurance Price Predictor - created using Gradient Boosting Model
+Medical Insurance Price Predictor - created using Random Forest Model
